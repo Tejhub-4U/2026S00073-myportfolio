@@ -7,6 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Rationale&display=swap" rel="stylesheet">
+  <script src="app.js" defer></script>
   <style>
     body {
       font-family: "Rationale";
@@ -16,9 +17,9 @@
 
 <body>
   <header>
-    <h1> My Portfolio </h1>
+    
     <nav class="navbar">
-
+     <h1 class =clicked-demo> My Portfolio </h1>
       <div class="nav-links">
         <a href="index.html">Home</a>
 
@@ -32,10 +33,11 @@
   </header>
 
   <main>
-
+    <h2 id="Greeting"></h2>
     <section id="car0">
-      <img src="../images/icon.jpg" alt="My Image" id="myImage" height = "100" width = "100">
+      <!-- <img src="../images/icon.jpg" alt="My Image" id="myImage" height = "100" width = "100"> -->
       <h2 id="tej">Tejith polisetty</h2> 
+      
       <p>-Aspiring Software Engineer</p>
     </section>
     <hr>
@@ -89,7 +91,7 @@
   </main>
 
   <footer class="footer">
-    <p class="copy">&copy 2026 My website.All rights reserved.</p>
+   <p class="copy" > &copy <span id ="year"> My website.All rights reserved</span> </p>
     <div class="links">
       <a href="#"> Twitter</a>
       <a href="#"> Instagram</a>

@@ -81,11 +81,12 @@ nav a:hover {
 }
 
 .navbar {
-    background-color: #b35900;
+    background-color:  #ffcc99;
     padding: 16px 32px;
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
+    color: #b35900;
 }
 
 .logo {
@@ -101,7 +102,7 @@ nav a:hover {
 }
 
 .nav-links a {
-    color: #ffcc99;
+    color:  #b35900;
     font-size: 1.5rem;
     padding: 8px 15px;
     border-radius: 20rem;
@@ -236,7 +237,7 @@ nav a:hover {
     padding: 1rem;
     margin-bottom: 2rem;
 }
-#ms {
+#ms { 
     background-color: #b35900;
     color: #ffcc99;
     border-radius: 25px;
@@ -480,3 +481,12 @@ li::marker {
     .links {
         justify-content: center;
     }
+    #Greeting {
+        color: #ffffff;
+        font-size: 50px;
+    }
+.clicked-demo {
+    background-color:#ffcc99;
+    color:#0c0600
+    
+}
